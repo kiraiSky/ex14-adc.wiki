@@ -1,12 +1,12 @@
 # LTIC
 
-# TPP1
+## TPP1
 
-**Info**
+### Info
  - 1º Ano / 1º Semestre
  - 5 ECTS
 
-**Docente**
+### Docente
  - **Nome:** João
  - "E-mail": joaogcunha@ualg.pt
 
