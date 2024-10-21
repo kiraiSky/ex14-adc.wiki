@@ -10,25 +10,25 @@
  - **Nome:** João
  - "E-mail": joaogcunha@ualg.pt
 
-**Objectivos**
+### Objectivos
 
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes à produção e publicação de informação.
 
-# Programação
+## Programação
 
-**Info**
+### Info
  - 1º Ano / 1º Semestre
  - 5 ECTS
 
-**Docente**
+### Docente
  - **Nome:** João
  - "E-mail": joaogcunha@ualg.pt
 
-**Objectivos**
+### Objectivos
 
 Esta disciplina pretende introduzir os conceitos e tecnologias de programação
 
-**Requisitos**
+### Requisitos
 
 Saber compilar
 
